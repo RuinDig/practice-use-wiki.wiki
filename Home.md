@@ -16,3 +16,4 @@ https://www.youtube.com/watch?v=1gYgM5c9L0I
 Twitterのツイート
 <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">なんでもないツイート</p>&mdash; RuinDig (@RuinDig) <a href="https://twitter.com/RuinDig/status/1380752705065345027?ref_src=twsrc%5Etfw">April 10, 2021</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 
+https://ruindig.hatenablog.jp
